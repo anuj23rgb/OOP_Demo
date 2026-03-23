@@ -1,0 +1,14 @@
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\bin\Debug\net10.0\OOP_Demo.exe
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\bin\Debug\net10.0\OOP_Demo.deps.json
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\bin\Debug\net10.0\OOP_Demo.runtimeconfig.json
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\bin\Debug\net10.0\OOP_Demo.dll
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\bin\Debug\net10.0\OOP_Demo.pdb
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\obj\Debug\net10.0\OOP_Demo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\obj\Debug\net10.0\OOP_Demo.AssemblyInfoInputs.cache
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\obj\Debug\net10.0\OOP_Demo.AssemblyInfo.cs
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\obj\Debug\net10.0\OOP_Demo.csproj.CoreCompileInputs.cache
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\obj\Debug\net10.0\OOP_Demo.dll
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\obj\Debug\net10.0\refint\OOP_Demo.dll
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\obj\Debug\net10.0\OOP_Demo.pdb
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\obj\Debug\net10.0\OOP_Demo.genruntimeconfig.cache
+C:\Users\anujb\Desktop\.Net Technology\OOP_Demo\OOP_Demo\obj\Debug\net10.0\ref\OOP_Demo.dll
